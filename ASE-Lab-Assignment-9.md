@@ -1,6 +1,6 @@
 # Welcome to the ASE-Lab-Assignment-9 wiki!
 
-# In this Assignmen Foursquare API has been used with MongoDB.
+# In this Assignment Foursquare API has been used with MongoDB.
 
 ## Venue Search using Foursquare API:
 
