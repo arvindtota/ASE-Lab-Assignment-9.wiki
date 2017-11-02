@@ -30,7 +30,7 @@
 ## Venue Delete:
 ### The venue can be deleted by entering the venue and by clicking on the 'Delete Venue' button,here the entered venue 'Pizza 51' will be deleted from the database which can be seen from the below images that there are only 10 entries:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/Delete.PNG)
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/mlabdel.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/mlabdelete.PNG)
 
 ## This is all about Lab Assignment 9.
 ## Thank you for reading my wiki for this Assignment.
