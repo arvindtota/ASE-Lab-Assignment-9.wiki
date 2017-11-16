@@ -23,21 +23,21 @@
 
 ## Insert Data:
 ### Clicking on the Insert data button will insert the data into the database, which can be seen from the below image:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/insert.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/insert1.PNG)
 ### MLab details:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/insert2.PNG)
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/insert3.PNG)
 
 ## Update Data:
 ### Clicking on the update data button will update the data in the database, which can be seen from the below image:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/update.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/update1.PNG)
 ### MLab details:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/update2.PNG)
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/update3.PNG)
 
 ## Delete Data:
 ### Entering a specific ID and clicking on the delete data button will delete the data from the database, which can be seen from the below image:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/delete.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/delete1.PNG)
 ### MLab details:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/delete2.PNG)
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/delete3.PNG)
