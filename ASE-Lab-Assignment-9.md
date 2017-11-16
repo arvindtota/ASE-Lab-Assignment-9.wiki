@@ -6,31 +6,41 @@
 
 ## Here the application takes the place and a food name as an input and displays the top ten venues as an output.
 
-## Home Page: 
-## The home page of the application can be seen from the below image:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/home.PNG)
+## Venue Search home page:
+### In this page the place is given as 'Kansas City' and the food is given as 'Pizza', the application displays the top ten venues in Kansas City as an output which can be observed from the below image:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/1.PNG)
 
-## Venue Search:
-### Here the place is given as 'Kansas City' and the food is given as 'Pizza', the application displays the top ten venues in Kansas City as an output which can be observed from the below image:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/kansasp.PNG)
+### Clicking on Edit details button will take you to a database page, where the user can update the database details.
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/Database%20details.PNG)
 
-## MongoDB:
-### The venues displayed will be stored in the Mlab which can be seen from the images below:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/mlab1.PNG)
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/mlab2.PNG)
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/mlab3.PNG)
+## Edit database details:
+## Get Data:
+### Clicking on the Get data button will display the database details, which can be seen from the below image:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/get.PNG)
+### MLab details:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/get2.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/get3.PNG)
 
-## Venue Update:
-### The venue can be updated by entering the venue and by clicking on the 'Update Venue' button,here the entered venue 'Arvind's Pizza' will be updated in the database which can be seen from the below image:
+## Insert Data:
+### Clicking on the Insert data button will insert the data into the database, which can be seen from the below image:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/insert.PNG)
+### MLab details:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/insert2.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/insert3.PNG)
+
+## Update Data:
+### Clicking on the update data button will update the data in the database, which can be seen from the below image:
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/update.PNG)
+### MLab details:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/update2.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/update3.PNG)
 
-### The updated venue will be stored in the Mlab which can be seen from the image below that a new entry has been added with 11 entries:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/mlabup.PNG)
-
-## Venue Delete:
-### The venue can be deleted by entering the venue and by clicking on the 'Delete Venue' button,here the entered venue 'Pizza 51' will be deleted from the database which can be seen from the below images that there are only 10 entries:
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/Delete.PNG)
-![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/mlabdelete.PNG)
+## Delete Data:
+### Entering a specific ID and clicking on the delete data button will delete the data from the database, which can be seen from the below image:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/delete.PNG)
+### MLab details:
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/delete2.PNG)
+![](https://github.com/arvindtota/ASE-Lab-Assignment-9/blob/master/Documentation/delete3.PNG)
 
 ## This is all about Lab Assignment 9.
 ## Thank you for reading my wiki for this Assignment.
